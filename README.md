@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 
 # 💫 About Me:
-🚀 What I Do<br>🦄 AI & GenAI Specialist: Building RAG pipelines, NLP models, and Cyber Threat Detection systems using Python & TensorFlow.<br>💻 Full Stack Developer: Architecting scalable web apps with React, Node.js, and Java.
+🚀 What I Do<br>💻 Full Stack Developer: Architecting scalable web apps with React, Node.js, and Java.
 
 
 ## 🌐 Socials:
